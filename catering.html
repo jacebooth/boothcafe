@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>The Booth Cafe | Catering</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+
+<style>
+body, html {
+  height: 100%;
+  font-family: "Inconsolata", sans-serif;
+  background-color: rgb(135, 143, 168);
+}
+
+.catering-header {
+  background-image: url("/w3images/coffeehouse.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 50%;
+}
+
+.w3-container {
+  background-color:rgb(135, 143, 168);
+}
+
+.card {
+  background-color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Top Nav -->
+<div class="w3-top">
+  <div class="w3-row w3-padding w3-black">
+    <div class="w3-col s3">
+      <a href="index.html" class="w3-button w3-block w3-black">HOME</a>
+    </div>
+  
+<div class="w3-col s3 w3-dropdown-hover">
+    <button class="w3-button w3-block w3-black">Sections</button>
+    <div class="w3-dropdown-content w3-bar-block w3-border">
+      <a href="#breakfast" class="w3-bar-item w3-button">Breakfast</a>
+      <a href="#lunch" class="w3-bar-item w3-button">Lunch</a>
+      <a href="#drinks" class="w3-bar-item w3-button">Drinks</a>
+    </div>
+  </div>
+    <div class="w3-col s3">
+    <a href="blog.html" class="w3-button w3-block w3-black">BLOG</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="gallery.html" class="w3-button w3-block w3-black">GALLERY</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="catering-header w3-display-container w3-grayscale-min">
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white" style="font-size:48px">
+      Catering by<br>The Booth Café
+    </span>
+  </div>
+</header>
+
+<!-- Content -->
+<div class="w3-content w3-padding-64" style="max-width:1000px">
+
+  <!-- Intro -->
+  <div class="w3-card w3-margin w3-padding card">
+    <h3><b>Let Us Cater Your Next Event</b></h3>
+    <p>
+      From office breakfasts to private gatherings, The Booth Café offers
+      fresh, made-to-order catering with the same care and quality you enjoy
+      in our café.
+    </p>
+    <p>
+      Simple. Reliable. Delicious.
+    </p>
+  </div>
+
+  <!-- Catering Options -->
+  <div class="w3-row-padding">
+
+    <div class="w3-half" id="breakfast">
+      <div class="w3-card w3-padding w3-margin card">
+        <h4><b>Breakfast Catering</b></h4>
+        <ul class="w3-ul">
+          <li>Assorted Muffins & Pastries</li>
+          <li>Breakfast Sandwich Trays</li>
+          <li>Waffles & Pancakes</li>
+          <li>Grits, Eggs & Sausage</li>
+          <li>Fresh Fruit Platters</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="w3-half" id="lunch">
+      <div class="w3-card w3-padding w3-margin card">
+        <h4><b>Lunch Catering</b></h4>
+        <ul class="w3-ul">
+          <li>Sandwich Platters</li>
+          <li>Salads & Sides</li>
+          <li>Chicken & Waffles Trays</li>
+          <li>Breakfast Burritos (All Day)</li>
+          <li>homeade pizza</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Coffee & Drinks -->
+  <div class="w3-card w3-margin w3-padding card" id="drinks">
+    <h4><b>Coffee & Beverage Service</b></h4>
+    <p>
+      Complete your event with fresh-brewed coffee and drinks.
+    </p>
+    <ul class="w3-ul">
+      <li>Regular & Iced Coffee</li>
+      <li>Hot Tea & Iced Tea</li>
+      <li>Milk, Juice & Smoothies</li>
+      <li>Milkshakes (upon request)</li>
+    </ul>
+  </div>
+
+  <!-- Catering Form -->
+  <div class="w3-card w3-margin w3-padding card">
+    <h4><b>Request Catering</b></h4>
+    <p>
+      Tell us about your event and we’ll get back to you as soon as possible.
+    </p>
+
+    <form action="/action_page.php" target="_blank">
+      <p>
+        <input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required>
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16 w3-border" type="email" placeholder="Email" required>
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Event Type">
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16 w3-border" type="number" placeholder="Number of Guests">
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16 w3-border" type="datetime-local">
+      </p>
+       <input class="w3-input w3-padding-16 w3-border" type="items"
+       placeholder="Items">
+      </p>
+      <p>
+        <textarea class="w3-input w3-padding-16 w3-border" placeholder="Details / Special Requests"></textarea>
+      </p>
+      <p>
+        <button class="w3-button w3-black" type="submit">
+          SUBMIT CATERING REQUEST
+        </button>
+      </p>
+    </form>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="w3-center w3-light-grey w3-padding-48 w3-large">
+  <p>
+    made by
+    <a href="#" class="w3-hover-text-green">PU.powerupent, LLC</a>
+  </p>
+</footer>
+
+</body>
+</html>

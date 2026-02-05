@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>W3.CSS Template</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+<style>
+body, html {
+  height: 100%;
+  font-family: "Inconsolata", sans-serif;
+}
+
+.bgimg {
+  background-position: center;
+  background-size: cover;
+  background-image: url("/w3images/coffeehouse.jpg");
+  min-height: 75%;
+}
+.w3-container{background-color: rgb(95, 134, 250);}
+.menu {
+  display: none;
+  color:rgb(255, 255, 255);
+  background-color: black;
+  
+}
+body{background-color: royalblue;}
+
+
+</style>
+</head>
+<body>
+
+
+<!-- Links (sit on top) -->
+<!-- Menu Container -->
+<div class="w3-row w3-padding w3-black">
+
+  <div class="w3-col s3">
+    <a href="index.html" class="w3-button w3-block w3-black">Home</a>
+  </div>
+
+  <!-- Dropdown Menu -->
+  <div class="w3-col s3 w3-dropdown-hover">
+    <button class="w3-button w3-block w3-black">Sections</button>
+    <div class="w3-dropdown-content w3-bar-block w3-border">
+      <a href="#about" class="w3-bar-item w3-button">About</a>
+      <a href="#menu" class="w3-bar-item w3-button">menu</a>
+      <a href="blog.html" class="w3-bar-item w3-button">blog</a>
+    </div>
+  </div>
+     <div class="w3-col s3">
+      <a href="catering.html" class="w3-button w3-block w3-black">Catering</a>
+    </div>
+     <div class="w3-col s3">
+      <a href="gallery.html" class="w3-button w3-block w3-black">Gallery</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header with image -->
+<header class="w3-display-container w3-content" style="max-width:150px; height:100px">
+
+  <div class="w3-display-middle w3-center w3-padding-large">
+    <h1 class="w3-xlarge w3-text-white">Booth Cafe</h1>
+  </div>
+
+</header>
+
+<!-- Add a background color and large text to the whole page -->
+<div class="w3-sand w3-grayscale w3-large">
+
+<!-- About Container -->
+<div class="w3-container" id="about">
+  <div class="w3-content" style="max-width:700px">
+    <h5 class="w3-center w3-padding-64"><span class="w3-tag w3-wide">ABOUT THE CAFE</span></h5>
+    <p>The Booth Café was named to honor family roots and the values of hard work, pride, and community. The name “Booth” represents a foundation built on consistency and care, reflecting the vision of creating a warm, welcoming space where people can gather, connect, and feel at home. More than just a café, The Booth Café stands as a place where quality coffee and meaningful connections come together.</p>
+    <p>In addition to our full espresso and brew bar menu, we serve fresh made-to-order breakfast and lunch sandwiches, as well as a selection of sides and salads and other good stuff.</p>
+    <div class="w3-panel w3-leftbar w3-light-grey">
+      <p><i>"From strong roots comes a place to gather."</i></p>
+    
+    </div>
+    <img src="images/coffee.jpg" style="width:100%;max-width:1000px" class="w3-margin-top">
+    <p><strong>Opening hours:</strong> Monday-saturday from 7am to 5pm.</p>
+    <p><strong>Address:</strong> 275 common street,5015, ma</p>
+  </div>
+</div>
+
+<!-- Menu Container -->
+<div class="w3-container" id="menu">
+  <div class="w3-content" style="max-width:700px">
+ 
+    <h5 class="w3-center w3-padding-48"><span class="w3-tag w3-wide">THE BREAKFAST MENU</span></h5>
+  
+    <div class="w3-row w3-center w3-card w3-padding">
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Eat');" id="myLink">
+        <div class="w3-col s6 tablink">Eat</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Drinks');">
+        <div class="w3-col s6 tablink">Drink</div>
+      </a>
+    </div>
+
+    <div id="Eat" class="w3-container menu w3-padding-48 w3-card">
+      <h5> your choice of muffim</h5>
+      <p>cranberry, raisins, lemon, cinnamon, Blueberry   -5.50</p><br>
+    
+      <h5>breakfast sandwhich</h5>
+      <p>homemade sandwich with breakfast sandwichn with your chioce of bacon, sausge,ham  with egg and cheese</p><br>
+    
+      <h5>Belgian Waffle</h5>
+      <p>Vanilla flavored batter with melted flour topped with an asoortment of Fruits  8:50</p><br>
+    
+      <h5>omlet</h5>
+      <p>eggs, sauagen,bacon or ham with roasted red pepper and garlic, with green onions 9.50w3-block</p><br>
+    
+      <h5>eggs bendict </h5>
+      <p> toast  topped with ham cheese and a poached egg </p> <br>
+    
+
+    <h5>hash and eggs</h5>
+      <p> corned beef hash with eggs wiht a side of homw fries and toast </p><br>
+    
+
+    <h5> breakfast burrito</h5>
+      <p>  frnech fries with chriozo sausage grilled peppers and onions with scrambled egg and cheese wrap ina tortilla </p><br>
+    
+    <h5>grits and sausge </h5>
+      <p> homeade grits with handmade suage and your choice of eggs<br>
+
+    <h5> chicken and waffles</h5>
+      <p> fried chiken and waffles with syrup  </p><br>
+    
+    <h5>Blueberry Pancakes</h5>
+      <p> homemade in house served with  homemade suryup top melted butter and more Blueberry </p><br>
+    </div>
+
+
+    <div id="Drinks" class="w3-container menu w3-padding-48 w3-card">
+      <h5>Coffee</h5>
+      <p>Regular coffee 2.50</p><br>
+    
+      <h5>Chocolato</h5>
+      <p>Chocolate espresso with milk 4.50</p><br>
+    
+      <h5> smoothe</h5>
+      <p> choice between  starberry and bannanas or  pinapple and mango 5.00</p><br>
+    
+      <h5>Iced tea</h5>
+      <p>Hot tea, except not hot 3.00</p><br>
+    
+      <h5>milkshake</h5>
+      <p> choice between  starberry,chocolate, vanilla  2.50</p>
+
+       <h5>milk</h5>
+      <p> choice between whole,half,3% ,2%, almond and oat, 2.50</p>
+
+      <h5>orange juice</h5>
+      <p> its just orange juice  2.50</p>
+    </div>  
+
+
+<div class="w3-content w3-section" style="max-width:500px">
+  <img class="mySlides" src="images/coffee.jpg" style="width:100%">
+  <img class="mySlides" src="images/coffee 1.jpg" style="width:100%">
+  <img class="mySlides" src="images/coffee 2.jpg" style="width:100%">
+  <img class="mySlides" src="images/coffee 3.jpg" style="width:100%">
+</div>
+
+<script>
+var myIndex = 0;
+carousel();
+
+function carousel() {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  myIndex++;
+  if (myIndex > x.length) {myIndex = 1}    
+  x[myIndex-1].style.display = "block";  
+  setTimeout(carousel, 2000); // Change image every 2 seconds
+}
+</script>
+  </div>
+</div>
+
+
+
+<!-- End page content -->
+</div>
+
+<!-- Footer -->
+<footer class="w3-center w3-light-grey w3-padding-48 w3-large">
+  <p>made by<a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-text-green">PU.powerupent, LLC</a></p>
+</footer>
+
+<script>
+// Tabbed Menu
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" w3-dark-grey", "");
+  }
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.className += " w3-dark-grey";
+}
+document.getElementById("myLink").click();
+</script>
+
+</body>
+</html>

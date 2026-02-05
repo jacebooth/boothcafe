@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>The Booth Cafe | Blog</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+
+<style>
+body, html {
+  height: 100%;
+  font-family: "Inconsolata", sans-serif;
+  background-color:  rgb(135, 143, 168);
+}
+
+.blog-header {
+  background-image: url("/w3images/coffeehouse.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 50%;
+}
+
+.w3-container {
+background-color: rgb(135, 143, 168);}
+
+.post-card {background-color: rgb(135, 143, 168);}
+
+</style>
+</head>
+
+<body>
+
+<!-- Top Nav -->
+<div class="w3-top">
+  <div class="w3-row w3-padding w3-black">
+    <div class="w3-col s3">
+      <a href="index.html" class="w3-button w3-block w3-black">HOME</a>
+    </div>
+  <div class="w3-col s3 w3-dropdown-hover">
+    <button class="w3-button w3-block w3-black">sections</button>
+    <div class="w3-dropdown-content w3-bar-block w3-border">
+       <a href="#Why Community Matters in a Café" class="w3-bar-item w3-button">Why Community Matters in a Café</a>
+      <a href="#Behind the Breakfast Menu" class="w3-bar-item w3-button">Behind the Breakfast Menu</a>
+      <a href="#About the Blog" class="w3-bar-item w3-button">About the Blog
+</a>
+    </div>
+  </div>
+    <div class="w3-col s3">
+      <a href="gallery.html" class="w3-button w3-block w3-black w3-black ">gallery</a>
+    </div>
+    <div class="w3-col s3">
+      <a href="catering.html" class="w3-button w3-block w3-black w3-black">catering</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="blog-header w3-display-container w3-grayscale-min">
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white" style="font-size:48px">
+      The Booth Café<br>Blog
+    </span>
+  </div>
+</header>
+
+<!-- Page Content -->
+<div class="w3-content w3-padding-64" style="max-width:1200px">
+<div class="w3-sand w3-grayscale w3-large">
+  <div class="w3-row">
+
+    <!-- Blog Posts -->
+    <div class="w3-col l8 s12">
+
+      <!-- Post 1 -->
+      <div class="w3-card w3-margin w3-padding post-card" id="Why Community Matters in a Café">
+        <h3><b>Why Community Matters in a Café</b></h3>
+        <h5>Roots, Coffee & Connection <span class="w3-opacity">January 2026</span></h5>
+
+     
+
+        <p>
+          The Booth Café was built on the belief that coffee is more than a drink —
+          it’s a reason to slow down, talk, and feel connected. From regulars who
+          stop in every morning to first-time visitors, community is our foundation.
+        </p>
+
+        <p>
+          Every cup we serve represents care, consistency, and pride in what we do.
+        </p>
+
+        <p>
+          <button class="w3-button w3-black w3-margin-top">READ MORE</button>
+        </p>
+      </div>
+
+      <!-- Post 2 -->
+      <div class="w3-card w3-margin w3-padding post-card" id="Behind the Breakfast Menu">
+        <h3><b>Behind the Breakfast Menu</b></h3>
+        <h5>Made Fresh, Served With Pride <span class="w3-opacity">January 2026</span></h5>
+
+        
+
+        <p>
+          Our breakfast menu is inspired by comfort food, family recipes, and
+          the kind of meals that start your day right. Every sandwich and waffle
+          is made to order — no shortcuts.
+        </p>
+
+        <p>
+          <button class="w3-button w3-black w3-margin-top">READ MORE</button>
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Sidebar -->
+    <div class="w3-col l4">
+
+      <!-- About Card -->
+      <div class="w3-card w3-margin w3-padding post-card" id="About the Blog">
+        <h4><b>About the Blog</b></h4>
+        <p>
+          Stories from The Booth Café — from our kitchen, our coffee bar,
+          and the people who make this place feel like home.
+        </p>
+      </div>
+
+      <!-- Categories -->
+      <div class="w3-card w3-margin post-card">
+        <div class="w3-container w3-black">
+          <h4>Categories</h4>
+        </div>
+    
+        </ul>
+      </div>
+
+      
+
+      <!-- Recent Posts -->
+      <div class="w3-card w3-margin post-card">
+        <div class="w3-container w3-black"></div>
+</div>
+<button onclick="myFunction('Demo1')" class="w3-button w3-block w3-black w3-left-align">Items</button>
+<div id="Demo1" class="w3-hide w3-container">
+    <p>    <ul class="w3-ul w3-hoverable">
+          <li>Café Life</li>
+          <li>Breakfast & Coffee</li>
+          <li>Community</li>
+          <li>Events</li></p>
+</div>
+
+<button onclick="myFunction('Demo2')" class="w3-button w3-block w3-black w3-left-align">Recent posts</button>
+<div id="Demo2" class="w3-hide w3-container">
+    <p>
+         <ul class="w3-ul w3-hoverable">
+          <li>Why Community Matters</li>
+          <li>Behind the Breakfast Menu</li>
+          <li>Our Coffee Philosophy</li>
+        </ul>
+    </p>
+</div>
+
+  </div>
+
+</div>
+<script>
+function myFunction(id) {
+  var x = document.getElementById(id);
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+   
+   
+  }
+}
+</script>
+
+<!-- Footer -->
+<footer class="w3-center w3-light-grey w3-padding-48 w3-large">
+  <p>
+    made by
+    <a href="#" class="w3-hover-text-green">PU.powerupent, LLC</a>
+  </p>
+</footer>
+
+</body>
+</html>
